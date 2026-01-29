@@ -1,0 +1,5 @@
+runtime: node
+env: standard
+handlers:
+  - url: /.*
+    script: auto
