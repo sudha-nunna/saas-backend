@@ -1,7 +1,8 @@
-services:
+﻿services:
   - type: web
     name: inventory-backend
     env: node
+    rootDir: backend
     buildCommand: npm install
     startCommand: npm start
     envVars:
@@ -16,4 +17,4 @@ services:
       - key: SENDGRID_API_KEY
         sync: false
       - key: FRONTEND_URL
-        value: https://your-vercel-domain.vercel.app
+        sync: false
